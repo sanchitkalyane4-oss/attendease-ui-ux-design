@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="skGrad" x1="8" y1="8" x2="56" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3B82F6" />
+      <stop offset="100%" stop-color="#7C3AED" />
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="#060B18" />
+  <rect x="2" y="2" width="60" height="60" rx="12" stroke="url(#skGrad)" stroke-opacity="0.45" stroke-width="2" />
+  <path
+    d="M17.5 23.5C17.5 20.4624 19.9624 18 23 18H30.5V23H23.5C22.6716 23 22 23.6716 22 24.5C22 25.3284 22.6716 26 23.5 26H27C30.3137 26 33 28.6863 33 32V33.5C33 36.8137 30.3137 39.5 27 39.5H18V34.5H26.5C27.3284 34.5 28 33.8284 28 33V32.5C28 31.6716 27.3284 31 26.5 31H23C19.9624 31 17.5 28.5376 17.5 25.5V23.5Z"
+    fill="#F8FAFC"
+  />
+  <path
+    d="M36 18H41V27.2L47.8 18H53.8L46.1 28.2L54.2 39.5H48L41 29.6V39.5H36V18Z"
+    fill="url(#skGrad)"
+  />
+</svg>
